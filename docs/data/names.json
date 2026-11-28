@@ -618,8 +618,7 @@
 "mymarket": "Creta Farms Εν Ελλάδι Παριζάκι Χωρίς Γλουτένη 310gr"
 },
 "creta-farms-loukanika-choriatika-me-graviera-kritis-400gr": {
-"masoutis": "Creta Farms Λουκάνικα Χωριάτικα Με Γραβιέρα 400γρ.",
-"mymarket": "Creta Farms Λουκάνικα Χωριάτικα Με Γραβιέρα Κρήτης 400gr"
+"masoutis": "Creta Farms Λουκάνικα Χωριάτικα Με Γραβιέρα 400γρ."
 },
 "creta-farms-loukanika-choriatika-me-myrodika-400gr": {
 "masoutis": "Creta Farms Λουκάνικα Χωριάτικα Με Μυρωδικά 400γρ.",
@@ -979,7 +978,8 @@
 "mymarket": "Green Cola 6x330ml"
 },
 "green-gkazoza-6x330ml": {
-"masoutis": "Green Γκαζόζα 6x330ml."
+"masoutis": "Green Γκαζόζα 6x330ml.",
+"mymarket": "Green Γκαζόζα 6x330ml"
 },
 "haagen-dazs-pagoto-salted-caramel-400gr-460ml": {
 "masoutis": "Haagen Dazs Παγωτό Salted Caramel 400γρ. /460ml.",
@@ -1166,8 +1166,7 @@
 "mymarket": "Jacobs Gold Στιγμιαίος Καφές 200gr"
 },
 "jacobs-kafes-filtrou-eklektos-250gr": {
-"masoutis": "Jacobs Καφές Φίλτρου Εκλεκτός 250γρ.",
-"mymarket": "JACOBS Καφές Φίλτρου Εκλεκτός 250gr"
+"masoutis": "Jacobs Καφές Φίλτρου Εκλεκτός 250γρ."
 },
 "jacobs-kafes-filtrou-karamelomeno-amygdalo-250gr": {
 "masoutis": "Jacobs Καφές Φίλτρου Καραμελωμένο Αμύγδαλο 250γρ.",
@@ -1419,8 +1418,7 @@
 "mymarket": "Lux Αφρόλουτρο Sweet Dahlia 600ml"
 },
 "lux-kremosapouno-magical-orchid-antallaktiko-750ml": {
-"masoutis": "Lux Κρεμοσάπουνο Magical Orchids Ανταλλακτικό 750ml.",
-"mymarket": "Lux Κρεμοσάπουνο Magical Orchid Ανταλλακτικό 750ml"
+"masoutis": "Lux Κρεμοσάπουνο Magical Orchids Ανταλλακτικό 750ml."
 },
 "lux-kremosapouno-secret-poppy-antallaktiko-750ml": {
 "masoutis": "Lux Κρεμοσάπουνο Secret Poppy Ανταλλακτικό 750ml.",
@@ -1528,8 +1526,7 @@
 "mymarket": "Melissa Σιμιγδάλι Χονδρό 500gr"
 },
 "melissa-spaggeti-me-karoto-400gr": {
-"masoutis": "Melissa Σπαγγέτι Με Καρότο 400γρ.",
-"mymarket": "Melissa Σπαγγέτι Με Καρότο 400gr"
+"masoutis": "Melissa Σπαγγέτι Με Καρότο 400γρ."
 },
 "melissa-spaggeti-me-spanaki-400gr": {
 "masoutis": "Melissa Σπαγγέτι Με Σπανάκι 400γρ.",

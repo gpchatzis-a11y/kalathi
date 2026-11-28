@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-27T17:47+02:00",
+"updated": "2026-11-28T16:52+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5972,12 +5972,30 @@
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
-"product": "green-gkazoza-6x330ml",
+"product": "creta-farms-loukanika-choriatika-me-graviera-kritis-400gr",
 "chain": "mymarket",
-"url": "https://www.mymarket.gr/green-gkazoza-6x330ml",
-"error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.mymarket.gr/green-gkazoza-6x330ml"
+"url": "https://www.mymarket.gr/creta-farms-loukanika-choriatika-me-graviera-kritis-400gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "jacobs-kafes-filtrou-eklektos-250gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/jacobs-kafes-filtrou-eklektos-250gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "lux-kremosapouno-magical-orchid-antallaktiko-750ml",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/lux-kremosapouno-magical-orchid-antallaktiko-750ml",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "melissa-spaggeti-me-karoto-400gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/melissa-spaggeti-me-karoto-400gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1332,
+"ok": 1329,
 "total": 1335
 }
