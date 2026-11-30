@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T16:59+02:00",
+"updated": "2026-11-30T19:35+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5960,12 +5960,24 @@
 ],
 "errors": [
 {
+"product": "gala-delta-fresko-1lt",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Gala-and-Fytika-Rofimata/Fresko-gala/Gala-Fresko-Kathimerina-Plires-1lt/p/7617631",
+"error": "TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"product-properties-price-info\\\"] [data-testid=\\\"product-block-price\\\"]\") to be visible\n"
+},
+{
 "product": "bref-wc-block-blue-activ-hygiene-50gr",
 "chain": "masoutis",
 "url": "https://www.masoutis.gr/categories/item/bref-wc-blue-active-mplok-toualetas-hygiene-50gr?3144490=",
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
+},
+{
+"product": "klinex-pure-hygiene-katharistiko-patomatos-powder-1lt",
+"chain": "masoutis",
+"url": "https://www.masoutis.gr/categories/item/klinex-pure-hygiene-katharistiko-patwmatos-powder-fresh-1lt?3654522=",
+"error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 }
 ],
-"ok": 1334,
+"ok": 1332,
 "total": 1335
 }
