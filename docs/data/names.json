@@ -921,6 +921,7 @@
 "mymarket": "Fytro Ζάχαρη Μαύρη 500gr"
 },
 "gala-delta-fresko-1lt": {
+"ab": "ΔΕΛΤΑ | Γάλα Φρέσκο Καθημερινά Πλήρες 1lt",
 "masoutis": "Δέλτα Καθημερινά Φρέσκο Γάλα Πλήρες 3,5% Λιπαρά 1lt.",
 "mymarket": "ΔΕΛΤΑ Καθημερινά Φρέσκο Γάλα Πλήρες 1lt"
 },
@@ -1059,8 +1060,7 @@
 "mymarket": "Hell Ice Coffee Cappuccino 250ml"
 },
 "hell-ice-coffee-latte-250ml": {
-"masoutis": "Hell Ice Coffee Latte 250ml.",
-"mymarket": "Hell Ice Coffee Latte 250ml"
+"masoutis": "Hell Ice Coffee Latte 250ml."
 },
 "hell-ice-coffee-salted-caramel-250ml": {
 "masoutis": "Hell Ice Coffee Salted Caramel 250ml.",
@@ -1260,6 +1260,7 @@
 "mymarket": "Klinex Καθαριστικό Πατώματος Pure Hygiene Herbal 1lt"
 },
 "klinex-pure-hygiene-katharistiko-patomatos-powder-1lt": {
+"masoutis": "Klinex Pure Hygiene Καθαριστικό Πατώματος Powder Fresh 1lt.",
 "mymarket": "Klinex Pure Hygiene Καθαριστικό Πατώματος Powder 1lt"
 },
 "klinex-ultra-chlorini-fresh-2x750ml-giga-pack": {
@@ -2194,7 +2195,6 @@
 "mymarket": "Primo Gusto Σάλτσα Verdure Grigliate 350gr"
 },
 "psomi-tost-karamolegkos-480g": {
-"ab": "ΚΑΡΑΜΟΛΕΓΚΟΣ | Ψωμί Τοστ Ψίχα Σίτου 480g",
 "masoutis": "Καραμολέγκος Ψίχα Τοστ Ψωμί Σταρένιο Σε Φέτες 480γρ.",
 "mymarket": "Καραμολέγκος Ψωμί Τοστ Ψίχα Σταρένιο 480gr"
 },
