@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T02:30+02:00",
+"updated": "2026-12-03T07:38+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5960,24 +5960,18 @@
 ],
 "errors": [
 {
-"product": "psomi-tost-karamolegkos-480g",
-"chain": "ab",
-"url": "https://www.ab.gr/el/eshop/Artos-Zacharoplasteio/Psomi-toy-tost/Psomi-toy-tost-Sitoy/Psomi-Tost-Psicha-Sitoy-480g/p/7089061",
-"error": "TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"product-properties-price-info\\\"] [data-testid=\\\"product-block-price\\\"]\") to be visible\n"
-},
-{
 "product": "bref-wc-block-blue-activ-hygiene-50gr",
 "chain": "masoutis",
 "url": "https://www.masoutis.gr/categories/item/bref-wc-blue-active-mplok-toualetas-hygiene-50gr?3144490=",
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
-"product": "hell-ice-coffee-latte-250ml",
+"product": "papadopoulou-2plo-crush-pralina-fountoukiou-50gr",
 "chain": "mymarket",
-"url": "https://www.mymarket.gr/hell-ice-coffee-latte-250ml",
+"url": "https://www.mymarket.gr/papadopoulou-2plo-crush-pralina-fountoukiou-50gr",
 "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1332,
+"ok": 1333,
 "total": 1335
 }
