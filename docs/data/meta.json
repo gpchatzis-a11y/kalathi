@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T07:38+02:00",
+"updated": "2026-12-04T08:40+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5966,12 +5966,18 @@
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
-"product": "papadopoulou-2plo-crush-pralina-fountoukiou-50gr",
+"product": "misko-saltsa-vasilikos-krasi-500gr",
 "chain": "mymarket",
-"url": "https://www.mymarket.gr/papadopoulou-2plo-crush-pralina-fountoukiou-50gr",
+"url": "https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr",
+"error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
+},
+{
+"product": "vitam-soft-me-voutyro-225gr-1",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/vitam-soft-me-voutyro-225gr-1",
 "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1333,
+"ok": 1332,
 "total": 1335
 }
