@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T08:40+02:00",
+"updated": "2026-12-05T17:02+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5966,18 +5966,54 @@
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
+"product": "aim-complete-8-actions-odontokrema-complete-protection-75ml",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/aim-complete-8-actions-odontokrema-complete-protection-75ml",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
 "product": "misko-saltsa-vasilikos-krasi-500gr",
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr",
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
 },
 {
-"product": "vitam-soft-me-voutyro-225gr-1",
+"product": "molto-krouasan-pralina-fountouki-3x98gr",
 "chain": "mymarket",
-"url": "https://www.mymarket.gr/vitam-soft-me-voutyro-225gr-1",
+"url": "https://www.mymarket.gr/molto-krouasan-pralina-fountouki-3x98gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "olympos-fysikos-chymos-portokali-500ml",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/olympos-fysikos-chymos-portokali-500ml",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "papadopoulou-psomi-fetes-polysporo-choris-glouteni-300gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/papadopoulou-psomi-fetes-polysporo-choris-glouteni-300gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "violanta-mpiskota-vromis-me-meli-200gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/violanta-mpiskota-vromis-me-meli-200gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "vitam-soft-light-225gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/vitam-soft-light-225gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "yfantis-fouantre-choirino-psito-myrodika-choris-glouteni-100",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/yfantis-fouantre-choirino-psito-myrodika-choris-glouteni-100gr",
 "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1332,
+"ok": 1326,
 "total": 1335
 }
