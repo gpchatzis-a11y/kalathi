@@ -529,7 +529,8 @@
 "mymarket": "Coca-Cola Zero 4x500ml"
 },
 "coca-cola-zero-6x150ml": {
-"masoutis": "Coca Cola Zero 6x150ml."
+"masoutis": "Coca Cola Zero 6x150ml.",
+"mymarket": "Coca-Cola Zero 6x150ml"
 },
 "coca-cola-zero-lemon-6x330ml": {
 "masoutis": "Coca Cola Zero Λεμόνι 6x330ml.",
@@ -919,6 +920,7 @@
 "mymarket": "Fytro Ζάχαρη Μαύρη 500gr"
 },
 "gala-delta-fresko-1lt": {
+"ab": "ΔΕΛΤΑ | Γάλα Φρέσκο Καθημερινά Πλήρες 1lt",
 "masoutis": "Δέλτα Καθημερινά Φρέσκο Γάλα Πλήρες 3,5% Λιπαρά 1lt.",
 "mymarket": "ΔΕΛΤΑ Καθημερινά Φρέσκο Γάλα Πλήρες 1lt"
 },
@@ -1059,7 +1061,8 @@
 "mymarket": "Hell Ice Coffee Latte 250ml"
 },
 "hell-ice-coffee-salted-caramel-250ml": {
-"masoutis": "Hell Ice Coffee Salted Caramel 250ml."
+"masoutis": "Hell Ice Coffee Salted Caramel 250ml.",
+"mymarket": "Hell Ice Coffee Salted Caramel 250ml"
 },
 "hellmanns-moustarda-apali-250gr": {
 "masoutis": "Hellmann's Μουστάρδα Απαλή 250γρ.",
@@ -1955,7 +1958,8 @@
 "mymarket": "Όλυμπος Φυσικός Χυμός Πορτοκάλι Aπό Σπίτι 1lt"
 },
 "olympos-gala-fresko-epilegmeno-37-lipara-1lt": {
-"masoutis": "Όλυμπος Επιλεγμένο Φρέσκο Γάλα 1,7% Λιπαρά 1lt."
+"masoutis": "Όλυμπος Επιλεγμένο Φρέσκο Γάλα 1,7% Λιπαρά 1lt.",
+"mymarket": "Όλυμπος Γάλα Φρέσκο Επιλεγμένο 3,7% Λιπαρά 1lt"
 },
 "olympos-gala-fresko-epilegmeno-37lipara-15lt": {
 "masoutis": "Όλυμπος Επιλεγμένο Φρέσκο Γάλα 3,7% Λιπαρά 1,5lt.",
@@ -2187,7 +2191,6 @@
 "mymarket": "Primo Gusto Σάλτσα Verdure Grigliate 350gr"
 },
 "psomi-tost-karamolegkos-480g": {
-"ab": "ΚΑΡΑΜΟΛΕΓΚΟΣ | Ψωμί Τοστ Ψίχα Σίτου 480g",
 "masoutis": "Καραμολέγκος Ψίχα Τοστ Ψωμί Σταρένιο Σε Φέτες 480γρ.",
 "mymarket": "Καραμολέγκος Ψωμί Τοστ Ψίχα Σταρένιο 480gr"
 },
