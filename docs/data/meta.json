@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:44+02:00",
+"updated": "2026-12-17T14:22+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5972,6 +5972,12 @@
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
+"product": "dove-afroloutro-silky-velvet-720ml",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/dove-afroloutro-silky-velvet-720ml",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
 "product": "hansaplast-krema-anaplasis-podion-100ml",
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/hansaplast-krema-anaplasis-podion-100ml",
@@ -5990,18 +5996,18 @@
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/mevgal-high-protein-epidorpio-fraoulas-170gr"
 },
 {
+"product": "mevgal-high-protein-poutigka-vanilia-200gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/mevgal-high-protein-poutigka-vanilia-200gr",
+"error": "ConnectionError: HTTPSConnectionPool(host='www.mymarket.gr', port=443): Read timed out."
+},
+{
 "product": "misko-saltsa-vasilikos-krasi-500gr",
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr",
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
-},
-{
-"product": "papadopoulou-mpiskota-cookies-me-kommatia-sokolatas-180gr",
-"chain": "mymarket",
-"url": "https://www.mymarket.gr/papadopoulou-mpiskota-cookies-me-kommatia-sokolatas-180gr",
-"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1328,
+"ok": 1327,
 "total": 1335
 }
