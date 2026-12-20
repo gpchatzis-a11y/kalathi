@@ -778,6 +778,7 @@
 "mymarket": "Fa Coconut Milk Αφρόλουτρο 750ml"
 },
 "fa-pink-passion-roll-on-aposmitiko-50ml": {
+"masoutis": "Fa Αποσμητικό Roll-On Pink Passion 50ml.",
 "mymarket": "Fa Pink Passion Roll-On Αποσμητικό 50ml"
 },
 "fage-ageladitsa-giaourti-agelados-0-lipara-3x200gr": {
@@ -919,7 +920,6 @@
 "mymarket": "Fytro Ζάχαρη Μαύρη 500gr"
 },
 "gala-delta-fresko-1lt": {
-"ab": "ΔΕΛΤΑ | Γάλα Φρέσκο Καθημερινά Πλήρες 1lt",
 "masoutis": "Δέλτα Καθημερινά Φρέσκο Γάλα Πλήρες 3,5% Λιπαρά 1lt.",
 "mymarket": "ΔΕΛΤΑ Καθημερινά Φρέσκο Γάλα Πλήρες 1lt"
 },
@@ -2025,8 +2025,7 @@
 "mymarket": "Oriental Express Καλαμποκάκια \"Μικρά\" 330gr"
 },
 "oriental-express-panko-frygania-panarismatos-200gr": {
-"masoutis": "Oriental Express Πάνκο Φρυγανιά Παναρίσματος 200γρ.",
-"mymarket": "Oriental Express Panko Φρυγανιά Παναρίσματος 200gr"
+"masoutis": "Oriental Express Πάνκο Φρυγανιά Παναρίσματος 200γρ."
 },
 "oriental-express-sos-tsili-200ml": {
 "masoutis": "Oriental Express Σως Τσίλι 200ml.",
