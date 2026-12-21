@@ -920,6 +920,7 @@
 "mymarket": "Fytro Ζάχαρη Μαύρη 500gr"
 },
 "gala-delta-fresko-1lt": {
+"ab": "ΔΕΛΤΑ | Γάλα Φρέσκο Καθημερινά Πλήρες 1lt",
 "masoutis": "Δέλτα Καθημερινά Φρέσκο Γάλα Πλήρες 3,5% Λιπαρά 1lt.",
 "mymarket": "ΔΕΛΤΑ Καθημερινά Φρέσκο Γάλα Πλήρες 1lt"
 },
@@ -2025,7 +2026,8 @@
 "mymarket": "Oriental Express Καλαμποκάκια \"Μικρά\" 330gr"
 },
 "oriental-express-panko-frygania-panarismatos-200gr": {
-"masoutis": "Oriental Express Πάνκο Φρυγανιά Παναρίσματος 200γρ."
+"masoutis": "Oriental Express Πάνκο Φρυγανιά Παναρίσματος 200γρ.",
+"mymarket": "Oriental Express Panko Φρυγανιά Παναρίσματος 200gr"
 },
 "oriental-express-sos-tsili-200ml": {
 "masoutis": "Oriental Express Σως Τσίλι 200ml.",
@@ -2181,8 +2183,7 @@
 "mymarket": "President Τυρί Φέτες Toast Light 200gr"
 },
 "primo-gusto-saltsa-pesto-mediterraneo-190gr": {
-"masoutis": "Primo Gusto Σάλτσα Pesto Mediterraneo 190γρ.",
-"mymarket": "Primo Gusto Σάλτσα Pesto Mediterraneo 190gr"
+"masoutis": "Primo Gusto Σάλτσα Pesto Mediterraneo 190γρ."
 },
 "primo-gusto-saltsa-verdure-grigliate-350gr": {
 "masoutis": "Primo Gusto Σάλτσα Verdure Grigliate 350γρ.",
@@ -2473,8 +2474,7 @@
 "mymarket": "UHU Συλλέκτης Υγρασίας Βανίλια 40gr"
 },
 "vahine-fysiko-aroma-portokaliou-20ml": {
-"masoutis": "Vahine Φυσικό Άρωμα Πορτοκαλιού 20ml.",
-"mymarket": "Vahine Φυσικό Άρωμα Πορτοκαλιού 20ml"
+"masoutis": "Vahine Φυσικό Άρωμα Πορτοκαλιού 20ml."
 },
 "varvagianni-mple-ouzo-700ml": {
 "masoutis": "Βαρβαγιάννη Ούζο Μπλε 700ml.",

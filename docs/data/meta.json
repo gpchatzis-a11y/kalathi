@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T13:34+02:00",
+"updated": "2026-12-21T15:42+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5960,12 +5960,6 @@
 ],
 "errors": [
 {
-"product": "gala-delta-fresko-1lt",
-"chain": "ab",
-"url": "https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Gala-and-Fytika-Rofimata/Fresko-gala/Gala-Fresko-Kathimerina-Plires-1lt/p/7617631",
-"error": "TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"product-properties-price-info\\\"] [data-testid=\\\"product-block-price\\\"]\") to be visible\n"
-},
-{
 "product": "bref-wc-block-blue-activ-hygiene-50gr",
 "chain": "masoutis",
 "url": "https://www.masoutis.gr/categories/item/bref-wc-blue-active-mplok-toualetas-hygiene-50gr?3144490=",
@@ -6002,9 +5996,15 @@
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
 },
 {
-"product": "oriental-express-panko-frygania-panarismatos-200gr",
+"product": "primo-gusto-saltsa-pesto-mediterraneo-190gr",
 "chain": "mymarket",
-"url": "https://www.mymarket.gr/oriental-express-panko-frygania-panarismatos-200gr",
+"url": "https://www.mymarket.gr/primo-gusto-saltsa-pesto-mediterraneo-190gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "vahine-fysiko-aroma-portokaliou-20ml",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/vahine-fysiko-aroma-portokaliou-20ml",
 "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
