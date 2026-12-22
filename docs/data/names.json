@@ -140,7 +140,6 @@
 "mymarket": "Airwick Active Fresh Αρωματικό Χώρου Σπρέυ Fresh 237ml"
 },
 "airwick-active-fresh-arromatiko-chorou-cotton-237ml": {
-"masoutis": "Airwick Active Fresh Αρωματικό Χώρου Σπρέι Cotton 237ml.",
 "mymarket": "Airwick Active Fresh Αρρωματικό Χώρου Cotton 237ml"
 },
 "airwick-essential-mist-aposmitiko-chorou-levanta-antallaktik": {
@@ -868,8 +867,7 @@
 "mymarket": "Fever Tree Ginger Ale 200ml"
 },
 "fever-tree-pink-grapefruit-soda-200ml": {
-"masoutis": "Fever Tree Σόδα Pink Grapefruit 200ml.",
-"mymarket": "Fever Tree Pink Grapefruit Σόδα 200ml"
+"masoutis": "Fever Tree Σόδα Pink Grapefruit 200ml."
 },
 "finlandia-vodka-700ml": {
 "masoutis": "Finladia Vodka 700ml.",
@@ -1173,8 +1171,7 @@
 "mymarket": "JACOBS Καφές Φίλτρου Καραμελωμένο Αμύγδαλο 250gr"
 },
 "jacobs-kafes-filtrou-vanilia-250gr": {
-"masoutis": "Jacobs Καφές Φίλτρου Βανίλια 250γρ.",
-"mymarket": "JACOBS Καφές Φίλτρου Βανίλια 250gr"
+"masoutis": "Jacobs Καφές Φίλτρου Βανίλια 250γρ."
 },
 "jacobs-stigmiaios-kafes-gold-95gr": {
 "masoutis": "Jacobs Gold Καφές Στιγμιαίος 95γρ.",
@@ -2183,14 +2180,14 @@
 "mymarket": "President Τυρί Φέτες Toast Light 200gr"
 },
 "primo-gusto-saltsa-pesto-mediterraneo-190gr": {
-"masoutis": "Primo Gusto Σάλτσα Pesto Mediterraneo 190γρ."
+"masoutis": "Primo Gusto Σάλτσα Pesto Mediterraneo 190γρ.",
+"mymarket": "Primo Gusto Σάλτσα Pesto Mediterraneo 190gr"
 },
 "primo-gusto-saltsa-verdure-grigliate-350gr": {
 "masoutis": "Primo Gusto Σάλτσα Verdure Grigliate 350γρ.",
 "mymarket": "Primo Gusto Σάλτσα Verdure Grigliate 350gr"
 },
 "psomi-tost-karamolegkos-480g": {
-"ab": "ΚΑΡΑΜΟΛΕΓΚΟΣ | Ψωμί Τοστ Ψίχα Σίτου 480g",
 "masoutis": "Καραμολέγκος Ψίχα Τοστ Ψωμί Σταρένιο Σε Φέτες 480γρ.",
 "mymarket": "Καραμολέγκος Ψωμί Τοστ Ψίχα Σταρένιο 480gr"
 },
@@ -2474,7 +2471,8 @@
 "mymarket": "UHU Συλλέκτης Υγρασίας Βανίλια 40gr"
 },
 "vahine-fysiko-aroma-portokaliou-20ml": {
-"masoutis": "Vahine Φυσικό Άρωμα Πορτοκαλιού 20ml."
+"masoutis": "Vahine Φυσικό Άρωμα Πορτοκαλιού 20ml.",
+"mymarket": "Vahine Φυσικό Άρωμα Πορτοκαλιού 20ml"
 },
 "varvagianni-mple-ouzo-700ml": {
 "masoutis": "Βαρβαγιάννη Ούζο Μπλε 700ml.",
