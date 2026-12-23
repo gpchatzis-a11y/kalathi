@@ -140,6 +140,7 @@
 "mymarket": "Airwick Active Fresh Αρωματικό Χώρου Σπρέυ Fresh 237ml"
 },
 "airwick-active-fresh-arromatiko-chorou-cotton-237ml": {
+"masoutis": "Airwick Active Fresh Αρωματικό Χώρου Σπρέι Cotton 237ml.",
 "mymarket": "Airwick Active Fresh Αρρωματικό Χώρου Cotton 237ml"
 },
 "airwick-essential-mist-aposmitiko-chorou-levanta-antallaktik": {
@@ -1171,7 +1172,8 @@
 "mymarket": "JACOBS Καφές Φίλτρου Καραμελωμένο Αμύγδαλο 250gr"
 },
 "jacobs-kafes-filtrou-vanilia-250gr": {
-"masoutis": "Jacobs Καφές Φίλτρου Βανίλια 250γρ."
+"masoutis": "Jacobs Καφές Φίλτρου Βανίλια 250γρ.",
+"mymarket": "Jacob's Καφές Φίλτρου Βανίλια 250gr"
 },
 "jacobs-stigmiaios-kafes-gold-95gr": {
 "masoutis": "Jacobs Gold Καφές Στιγμιαίος 95γρ.",
@@ -2035,7 +2037,6 @@
 "mymarket": "Οscar Σοκολατάκια Mini Dark 140gr"
 },
 "oscar-sokolatakia-mini-galaktos-140gr": {
-"masoutis": "Oscar Σοκολατάκια Γάλακτος Μίνι 140γρ.",
 "mymarket": "Oscar Σοκολατάκια Mini Γάλακτος 140gr"
 },
 "paliria-spitika-mousakas-350gr": {
@@ -2188,6 +2189,7 @@
 "mymarket": "Primo Gusto Σάλτσα Verdure Grigliate 350gr"
 },
 "psomi-tost-karamolegkos-480g": {
+"ab": "ΚΑΡΑΜΟΛΕΓΚΟΣ | Ψωμί Τοστ Ψίχα Σίτου 480g",
 "masoutis": "Καραμολέγκος Ψίχα Τοστ Ψωμί Σταρένιο Σε Φέτες 480γρ.",
 "mymarket": "Καραμολέγκος Ψωμί Τοστ Ψίχα Σταρένιο 480gr"
 },
