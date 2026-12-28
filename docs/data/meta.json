@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T14:30+02:00",
+"updated": "2026-12-28T16:53+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -6000,8 +6000,20 @@
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr",
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
+},
+{
+"product": "nounou-protein-cheese-se-fetes-180gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/nounou-protein-cheese-se-fetes-180gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"product": "rol-malaktiko-rouchon-kampos-45mez-900ml",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/rol-malaktiko-rouchon-kampos-45mez-900ml",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1328,
+"ok": 1326,
 "total": 1335
 }
