@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T15:31+02:00",
+"updated": "2026-12-31T15:47+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5960,33 +5960,9 @@
 ],
 "errors": [
 {
-"product": "gala-delta-fresko-1lt",
-"chain": "ab",
-"url": "https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Gala-and-Fytika-Rofimata/Fresko-gala/Gala-Fresko-Kathimerina-Plires-1lt/p/7617631",
-"error": "TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"product-properties-price-info\\\"] [data-testid=\\\"product-block-price\\\"]\") to be visible\n"
-},
-{
 "product": "bref-wc-block-blue-activ-hygiene-50gr",
 "chain": "masoutis",
 "url": "https://www.masoutis.gr/categories/item/bref-wc-blue-active-mplok-toualetas-hygiene-50gr?3144490=",
-"error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
-},
-{
-"product": "freskoulis-salata-gevma-quinoa-250gr",
-"chain": "masoutis",
-"url": "https://www.masoutis.gr/categories/item/freskoulhs-salata-geuma-quinoa-250gr?3680683=",
-"error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
-},
-{
-"product": "freskoulis-salata-gevma-tuna-250gr",
-"chain": "masoutis",
-"url": "https://www.masoutis.gr/categories/item/freskoulhs-salata-geuma-tuna-250gr?3680659=",
-"error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
-},
-{
-"product": "misko-kritharaki-chrysi-seira-500gr",
-"chain": "masoutis",
-"url": "https://www.masoutis.gr/categories/item/misko-xrush-seira-kritharaki-500gr?3216637=",
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
@@ -6020,6 +5996,6 @@
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
 }
 ],
-"ok": 1325,
+"ok": 1329,
 "total": 1335
 }

@@ -884,9 +884,11 @@
 "mymarket": "Freevia Υγρό Γλυκαντικό Στέβια 60ml"
 },
 "freskoulis-salata-gevma-quinoa-250gr": {
+"masoutis": "Φρεσκούλης Σαλάτα Γεύμα Quinoa 250γρ.",
 "mymarket": "Φρεσκούλης Σαλάτα Γεύμα Quinoa 250gr"
 },
 "freskoulis-salata-gevma-tuna-250gr": {
+"masoutis": "Φρεσκούλης Σαλάτα Γεύμα Tuna 250γρ.",
 "mymarket": "Φρεσκούλης Σαλάτα Γεύμα Tuna 250gr"
 },
 "friskies-active-xira-trofi-skylon-vodino-4kg": {
@@ -918,6 +920,7 @@
 "mymarket": "Fytro Ζάχαρη Μαύρη 500gr"
 },
 "gala-delta-fresko-1lt": {
+"ab": "ΔΕΛΤΑ | Γάλα Φρέσκο Καθημερινά Πλήρες 1lt",
 "masoutis": "Δέλτα Καθημερινά Φρέσκο Γάλα Πλήρες 3,5% Λιπαρά 1lt.",
 "mymarket": "ΔΕΛΤΑ Καθημερινά Φρέσκο Γάλα Πλήρες 1lt"
 },
@@ -1611,6 +1614,7 @@
 "mymarket": "Misko Κριθαράκι Χονδρό 500gr"
 },
 "misko-kritharaki-chrysi-seira-500gr": {
+"masoutis": "Misko Χρυσή Σειρά Κριθαράκι 500γρ.",
 "mymarket": "Misko Κριθαράκι Χρυσή Σειρά 500gr"
 },
 "misko-kritharaki-metrio-500gr": {
