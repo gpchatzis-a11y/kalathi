@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:47+02:00",
+"updated": "2027-01-01T16:20+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5966,6 +5966,12 @@
 "error": "TimeoutError: Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\".item-price\") to be visible\n"
 },
 {
+"product": "chryselia-exairetiko-partheno-elaiolado-3lt",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/chryselia-exairetiko-partheno-elaiolado-3lt",
+"error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/chryselia-exairetiko-partheno-elaiolado-3lt"
+},
+{
 "product": "fever-tree-pink-grapefruit-soda-200ml",
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/fever-tree-pink-grapefruit-soda-200ml",
@@ -5994,8 +6000,14 @@
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr",
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
+},
+{
+"product": "yfantis-ferrano-prosouto-se-fetes-80gr",
+"chain": "mymarket",
+"url": "https://www.mymarket.gr/yfantis-ferrano-prosouto-se-fetes-80gr",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1329,
+"ok": 1327,
 "total": 1335
 }
