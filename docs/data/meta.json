@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:20+02:00",
+"updated": "2027-01-02T14:53+02:00",
 "chains": {
 "mymarket": "My Market",
 "ab": "ΑΒ Βασιλόπουλος",
@@ -5960,6 +5960,48 @@
 ],
 "errors": [
 {
+"product": "alevri-allatini-1kg",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Vasika-typopoiimena-trofima/Aleyri-Simigdali/Aleyri-olon-ton-chriseon/Aleyri-Gia-Oles-tis-Chriseis-1kg/p/7087562",
+"error": "Error: Page.goto: net::ERR_CERT_REVOKED at https://www.ab.gr/el/eshop/Vasika-typopoiimena-trofima/Aleyri-Simigdali/Aleyri-olon-ton-chriseon/Aleyri-Gia-Oles-tis-Chriseis-1kg/p/7087562\nCall log:\n  - navigating"
+},
+{
+"product": "elaiolado-altis-1lt",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Vasika-typopoiimena-trofima/Elaiolado-and-Elies/Elaiolado-Klasiko/Elaiolado-Klasiko-1lt/p/7085999",
+"error": "Error: Page.goto: net::ERR_CERT_REVOKED at https://www.ab.gr/el/eshop/Vasika-typopoiimena-trofima/Elaiolado-and-Elies/Elaiolado-Klasiko/Elaiolado-Klasiko-1lt/p/7085999\nCall log:\n  - navigating to \"https://ww"
+},
+{
+"product": "gala-nounou-evapore-400g",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Gala-and-Fytika-Rofimata/Gala-Evapore/Gala-Sympyknomeno-Plires-400-gr/p/7133978",
+"error": "TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-testid=\\\"product-properties-price-info\\\"] [data-testid=\\\"product-block-price\\\"]\") to be visible\n"
+},
+{
+"product": "giaourti-total-2-1kg",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Giaoyrtia/Leyka-giaoyrtia/Giaoyrti-Straggisto-2-1kg/p/7079032",
+"error": "Error: Page.goto: net::ERR_CERT_REVOKED at https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Giaoyrtia/Leyka-giaoyrtia/Giaoyrti-Straggisto-2-1kg/p/7079032\nCall log:\n  - navigating to"
+},
+{
+"product": "meli-attiki-455g",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Proino-snacking-and-rofimata/Meli/Melia-Antheon-Konoforon/Meli-Klasiko-455g/p/7083018",
+"error": "Error: Page.goto: net::ERR_CERT_REVOKED at https://www.ab.gr/el/eshop/Proino-snacking-and-rofimata/Meli/Melia-Antheon-Konoforon/Meli-Klasiko-455g/p/7083018\nCall log:\n  - navigating to \"https://www.ab.gr/el/e"
+},
+{
+"product": "nero-zagori-6x1-5lt",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Kava-anapsyktika-nera-xiroi-karpoi/Nera/Epitrapezio-Metalliko-Nero/Nero-Fysiko-Metalliko-6x1-5lt/p/7092004",
+"error": "Error: Page.goto: net::ERR_CERT_REVOKED at https://www.ab.gr/el/eshop/Kava-anapsyktika-nera-xiroi-karpoi/Nera/Epitrapezio-Metalliko-Nero/Nero-Fysiko-Metalliko-6x1-5lt/p/7092004\nCall log:\n  - navigating to \"h"
+},
+{
+"product": "voutyro-lurpak-225g",
+"chain": "ab",
+"url": "https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Voytyro-Margarini/Voytyro/Voytyro-Analato-Skafaki-225g/p/7133607",
+"error": "Error: Page.goto: net::ERR_CERT_REVOKED at https://www.ab.gr/el/eshop/Galaktokomika-Fytika-Rofimata-and-Eidi-Psygeioy/Voytyro-Margarini/Voytyro/Voytyro-Analato-Skafaki-225g/p/7133607\nCall log:\n  - navigating"
+},
+{
 "product": "bref-wc-block-blue-activ-hygiene-50gr",
 "chain": "masoutis",
 "url": "https://www.masoutis.gr/categories/item/bref-wc-blue-active-mplok-toualetas-hygiene-50gr?3144490=",
@@ -6000,14 +6042,8 @@
 "chain": "mymarket",
 "url": "https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr",
 "error": "HTTPError: 410 Client Error: Gone for url: https://www.mymarket.gr/misko-saltsa-vasilikos-krasi-500gr"
-},
-{
-"product": "yfantis-ferrano-prosouto-se-fetes-80gr",
-"chain": "mymarket",
-"url": "https://www.mymarket.gr/yfantis-ferrano-prosouto-se-fetes-80gr",
-"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
 ],
-"ok": 1327,
+"ok": 1321,
 "total": 1335
 }

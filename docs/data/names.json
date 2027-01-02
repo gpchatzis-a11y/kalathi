@@ -168,7 +168,6 @@
 "mymarket": "Ajax Υγρό Καθαριστικό Kloron Λεμόνι 1lt"
 },
 "alevri-allatini-1kg": {
-"ab": "ΑΛΛΑΤΙΝΗ | Αλεύρι Για Όλες τις Χρήσεις 1kg",
 "masoutis": "Αλλατίνη Αλεύρι Για Όλες Τις Χρήσεις 1kg.",
 "mymarket": "Αλλατίνη Αλεύρι Για Όλες Τις Χρήσεις 1kg"
 },
@@ -733,7 +732,6 @@
 "mymarket": "Dove Κρεμοσάπουνο Ανταλλακτικό Silk 500ml"
 },
 "elaiolado-altis-1lt": {
-"ab": "ΑΛΤΙΣ | ΚΛΑΣΣΙΚΟ | Ελαιόλαδο Κλασικό 1lt",
 "masoutis": "Άλτις Ελαιόλαδο Κλασικό 1lt.",
 "mymarket": "Άλτις Κλασικό Ελαιόλαδο 1lt"
 },
@@ -924,7 +922,6 @@
 "mymarket": "ΔΕΛΤΑ Καθημερινά Φρέσκο Γάλα Πλήρες 1lt"
 },
 "gala-nounou-evapore-400g": {
-"ab": "ΝΟΥΝΟΥ | Γάλα Συμπυκνωμένο Πλήρες 400 gr",
 "masoutis": "Νουνού Γάλα Συμπυκνωμένο 400γρ.",
 "mymarket": "ΝΟΥΝΟΥ Συμπυκνωμένο Γάλα 400gr"
 },
@@ -941,7 +938,6 @@
 "mymarket": "Gerber Στικς Καλαμποκιού Φράουλα Μπανάνα 28gr"
 },
 "giaourti-total-2-1kg": {
-"ab": "TOTAL | Γιαούρτι Στραγγιστό 2% 1kg",
 "masoutis": "Φάγε Total Γιαούρτι Στραγγιστό 2% Λιπαρά 1kg.",
 "mymarket": "ΦΑΓΕ Total Στραγγιστό Γιαούρτι 2% Λιπαρά 1kg"
 },
@@ -1469,7 +1465,6 @@
 "mymarket": "Μέγα Βαμβάκι 100gr"
 },
 "meli-attiki-455g": {
-"ab": "ΑΤΤΙΚΗ | Μέλι Κλασικό 455g",
 "masoutis": "Αττική Μέλι Ελληνικό 455γρ.",
 "mymarket": "Attiki Μέλι 455gr"
 },
@@ -1740,7 +1735,6 @@
 "mymarket": "Νέα Φυτίνη Παραδοσιακή 400gr"
 },
 "nero-zagori-6x1-5lt": {
-"ab": "ΖΑΓΟΡΙ | Νερό Φυσικό Μεταλλικό 6x1.5lt",
 "masoutis": "Ζαγόρι Φυσικό Μεταλλικό Νερό 6x1,5lt.",
 "mymarket": "Ζαγόρι Φυσικό Μεταλλικό Νερό 1,5lt 6τεμ"
 },
@@ -2562,7 +2556,6 @@
 "mymarket": "Βιτάμ Soft Με Βούτυρο 225gr"
 },
 "voutyro-lurpak-225g": {
-"ab": "LURPAK | Βούτυρο Ανάλατο Σκαφάκι 225g",
 "mymarket": "Lurpak Βούτυρο Ανάλατο Σκαφάκι 225gr"
 },
 "wasa-original-fryganies-275gr": {
@@ -2586,7 +2579,8 @@
 "mymarket": "Xenia ΠΟΠ Καλαμάτα Εξαιρετικό Παρθένο Ελαιόλαδο 1lt"
 },
 "yfantis-ferrano-prosouto-se-fetes-80gr": {
-"masoutis": "Ifantis Ferrano Προσούτο Σε Φέτες 80γρ."
+"masoutis": "Ifantis Ferrano Προσούτο Σε Φέτες 80γρ.",
+"mymarket": "Υφαντής Ferrano Προσούτο Σε Φέτες 80gr"
 },
 "yfantis-fouantre-choirino-psito-myrodika-choris-glouteni-100": {
 "masoutis": "Ifantis Fouantre Χοιρινό Ψητό Με Μυρωδικά Χωρίς Γλουτένη 100γρ.",
